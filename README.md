@@ -15,7 +15,9 @@ XGBoost feature selection, SOM clustering of IMU data.
 - [dtwsom](https://github.com/andrii-patrikei/dtwsom): R package, SOMs for variable-length time series with DTW
 - [chaos-rcpp](https://github.com/andrii-patrikei/chaos-rcpp): R package, chaotic systems at controlled precision, Lyapunov spectra, RQA, DMD/HAVOK
 - [novel_SOM](https://github.com/andrii-patrikei/novel_SOM): 17 SOM variants benchmarked, with a precision ladder from fp32 to 256-bit MPFR
+- [local-llm-benchmark](https://github.com/andrii-patrikei/local-llm-benchmark): a 3-bit local LLM (Qwen4-35B-A3B, one 16 GB GPU)
+  tested as a coding agent on scientific code and compared with Claude, with my own plot-checking package `llm_tools`
 
-**Tools:** tsfresh · XGBoost · SOM (kohonen, aweSOM) · DTW · RQA · MPFR arbitrary precision · R · Python · Git
+**Tools:** tsfresh · XGBoost · SOM (kohonen, aweSOM) · DTW · RQA · MPFR arbitrary precision · R · Python · Git · local LLMs (llama.cpp, MCP)
 
 [ORCID](https://orcid.org/0000-0003-2015-4843) · [LinkedIn](https://www.linkedin.com/in/andrii-patrikei) · andriipatrikei@gmail.com
