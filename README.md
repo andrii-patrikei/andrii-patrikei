@@ -23,8 +23,8 @@ Plain code does the scoring. No cloud model runs in the pipeline.
 
 <a href="https://andrii-patrikei.github.io/local-llm-benchmark/results/"><img src="https://raw.githubusercontent.com/andrii-patrikei/local-llm-benchmark/main/images/agents_results.png" width="100%" alt="Left: share of movement recordings of unseen children in the right group for six methods. Every method gains when a child is compared with itself instead of with all children, the published map from 73% to 92%. Right: forecast against experiment for 359 settings, all close to the diagonal."></a>
 
-*Claude, a cloud model outside the pipeline, ran the two experiments in the picture and helped me write the code. For the
-left one, the local models had proposed nearly the same step three times that night, but could not test it.*
+*Claude Opus 5.6, a cloud model outside the pipeline, ran the two experiments in the picture and helped me write the code.
+For the left one, the local models had proposed nearly the same step three times that night, but could not test it.*
 
 #### Paper
 
